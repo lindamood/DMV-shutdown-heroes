@@ -1,0 +1,336 @@
+/* Custom styles for DMV Shutdown Heroes */
+
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+    --success-color: #198754;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #0dcaf0;
+    --light-color: #f8f9fa;
+    --dark-color: #212529;
+}
+
+/* General Styles */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navigation */
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.9);
+    transition: color 0.3s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: #fff;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(to right, #f8f9fa 0%, #e9ecef 100%);
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-section h1 {
+    color: var(--dark-color);
+}
+
+.hero-section .lead {
+    font-size: 1.1rem;
+    color: #495057;
+}
+
+/* Section Spacing */
+section {
+    padding: 4rem 0;
+}
+
+@media (max-width: 768px) {
+    section {
+        padding: 2rem 0;
+    }
+}
+
+/* Discount Cards */
+.discount-card .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    overflow: hidden;
+}
+
+.discount-card .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.discount-card .card-header {
+    border-bottom: none;
+    padding: 1rem 1.25rem;
+}
+
+.discount-card .card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.discount-card .card-body {
+    padding: 1.25rem;
+}
+
+.discount-card .card-footer {
+    border-top: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.discount-badge {
+    text-align: center;
+}
+
+.discount-badge .badge {
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* Category Sections */
+.category-section {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.category-section h3 {
+    color: var(--dark-color);
+    font-weight: 600;
+}
+
+.category-section .bi {
+    color: var(--primary-color);
+}
+
+/* Filter Buttons */
+#categoryFilters .btn {
+    margin: 0.25rem;
+    border-radius: 20px;
+    padding: 0.5rem 1.25rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+#categoryFilters .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+#categoryFilters .btn.active {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+/* Search Bar */
+.input-group {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.input-group .form-control {
+    border: none;
+    padding: 0.75rem 1.25rem;
+}
+
+.input-group .form-control:focus {
+    box-shadow: none;
+}
+
+.input-group-text {
+    background-color: white;
+    border: none;
+    padding-left: 1.25rem;
+}
+
+/* Alert Boxes */
+.alert {
+    border-radius: 10px;
+    border: none;
+}
+
+.alert-info {
+    background-color: #e7f3ff;
+    color: #004085;
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark-color);
+    margin-top: 4rem;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+/* About Section */
+#about ul {
+    line-height: 2;
+}
+
+#about h5 {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-top: 1.5rem;
+}
+
+/* Submit Section */
+#submit .card {
+    border: none;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+/* Utilities */
+.text-primary {
+    color: var(--primary-color) !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .hero-section .lead {
+        font-size: 1rem;
+    }
+
+    #categoryFilters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    #categoryFilters .btn {
+        flex: 1 1 auto;
+        min-width: 120px;
+    }
+
+    .discount-card .card-title {
+        font-size: 1rem;
+    }
+}
+
+/* Animation for page load */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.navbar {
+    animation: slideDown 0.5s ease-out;
+}
+
+/* Smooth transitions */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* Button hover effects */
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+/* Card improvements */
+.card {
+    border-radius: 10px;
+}
+
+.card-header {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+/* Icon styling */
+.bi {
+    vertical-align: middle;
+}
+
+/* Last updated badge */
+#lastUpdated {
+    font-weight: 600;
+    color: #004085;
+}
+
+/* Loading state (for future enhancements) */
+.loading {
+    text-align: center;
+    padding: 3rem;
+}
+
+.loading::after {
+    content: "Loading...";
+    font-size: 1.2rem;
+    color: var(--secondary-color);
+}
+
+/* Print styles */
+@media print {
+    .navbar,
+    #categoryFilters,
+    .input-group,
+    footer,
+    .btn {
+        display: none;
+    }
+
+    .discount-card .card {
+        break-inside: avoid;
+        margin-bottom: 1rem;
+    }
+
+    body {
+        font-size: 12pt;
+    }
+}
