@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit a Discount - DMV Shutdown Heroes</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-heart-fill"></i> DMV Shutdown Heroes
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#discounts">Discounts</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="submit.html">Submit a Discount</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Submission Form Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h1 class="mb-4 text-center">Submit a Discount for Federal Workers</h1>
+
+                    <div class="alert alert-info" role="alert">
+                        <i class="bi bi-info-circle-fill"></i>
+                        <strong>Thank you for supporting our community!</strong><br>
+                        Please fill out the form below to submit your business discount. All submissions will be reviewed before being published.
+                    </div>
+
+                    <div class="card shadow">
+                        <div class="card-body p-4">
+                            <form id="discountSubmissionForm" novalidate>
+                                <!-- Business Information -->
+                                <h4 class="mb-3"><i class="bi bi-building"></i> Business Information</h4>
+
+                                <div class="mb-3">
+                                    <label for="businessName" class="form-label">Business Name <span class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="businessName" required>
+                                    <div class="invalid-feedback">
+                                        Please provide your business name.
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="category" class="form-label">Category <span class="text-danger">*</span></label>
+                                    <select class="form-select" id="category" required>
+                                        <option value="">Choose a category...</option>
+                                        <option value="restaurants">Restaurants & Cafes</option>
+                                        <option value="fitness">Fitness & Wellness</option>
+                                        <option value="services">Services</option>
+                                        <option value="retail">Retail</option>
+                                        <option value="entertainment">Entertainment</option>
+                                    </select>
+                                    <div class="invalid-feedback">
+                                        Please select a category.
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="description" class="form-label">Business Description <span class="text-danger">*</span></label>
+                                    <textarea class="form-control" id="description" rows="3" maxlength="200" required></textarea>
+                                    <div class="form-text">Brief description of your business (max 200 characters)</div>
+                                    <div class="invalid-feedback">
+                                        Please provide a business description.
+                                    </div>
+                                </div>
+
+                                <hr class="my-4">
+
+                                <!-- Location Information -->
+                                <h4 class="mb-3"><i class="bi bi-geo-alt"></i> Location Information</h4>
+
+                                <div class="mb-3">
+                                    <label for="address" class="form-label">Street Address <span class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="address" placeholder="123 Main St" required>
+                                    <div class="invalid-feedback">
+                                        Please provide your street address.
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="city" class="form-label">City <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="city" required>
+                                        <div class="invalid-feedback">
+                                            Please provide your city.
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3 mb-3">
+                                        <label for="state" class="form-label">State <span class="text-danger">*</span></label>
+                                        <select class="form-select" id="state" required>
+                                            <option value="">Choose...</option>
+                                            <option value="DC">DC</option>
+                                            <option value="MD">MD</option>
+                                            <option value="VA">VA</option>
+                                        </select>
+                                        <div class="invalid-feedback">
+                                            Please select a state.
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3 mb-3">
+                                        <label for="zip" class="form-label">ZIP Code <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="zip" pattern="[0-9]{5}" maxlength="5" required>
+                                        <div class="invalid-feedback">
+                                            Please provide a valid 5-digit ZIP code.
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <hr class="my-4">
+
+                                <!-- Contact Information -->
+                                <h4 class="mb-3"><i class="bi bi-telephone"></i> Contact Information</h4>
+
+                                <div class="mb-3">
+                                    <label for="phone" class="form-label">Phone Number <span class="text-danger">*</span></label>
+                                    <input type="tel" class="form-control" id="phone" placeholder="(202) 555-0100" required>
+                                    <div class="invalid-feedback">
+                                        Please provide a phone number.
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="website" class="form-label">Website (optional)</label>
+                                    <input type="url" class="form-control" id="website" placeholder="https://www.example.com">
+                                    <div class="invalid-feedback">
+                                        Please provide a valid URL.
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Contact Email <span class="text-danger">*</span></label>
+                                    <input type="email" class="form-control" id="email" required>
+                                    <div class="form-text">We'll use this to contact you about your submission</div>
+                                    <div class="invalid-feedback">
+                                        Please provide a valid email address.
+                                    </div>
+                                </div>
+
+                                <hr class="my-4">
+
+                                <!-- Discount Details -->
+                                <h4 class="mb-3"><i class="bi bi-tag"></i> Discount Details</h4>
+
+                                <div class="mb-3">
+                                    <label for="discount" class="form-label">Discount Offer <span class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="discount" placeholder="e.g., 20% off total bill" required>
+                                    <div class="form-text">Brief description of the discount (e.g., "20% off", "Free appetizer", "$10 off")</div>
+                                    <div class="invalid-feedback">
+                                        Please describe the discount offer.
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="requirements" class="form-label">Requirements <span class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="requirements" placeholder="e.g., Valid federal ID or recent pay stub" required>
+                                    <div class="form-text">What do federal workers need to show to receive the discount?</div>
+                                    <div class="invalid-feedback">
+                                        Please specify the requirements.
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="validUntil" class="form-label">Valid Until <span class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="validUntil" placeholder="e.g., Duration of shutdown, December 31, 2025" required>
+                                    <div class="form-text">When does this offer expire?</div>
+                                    <div class="invalid-feedback">
+                                        Please specify when the offer expires.
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="additionalInfo" class="form-label">Additional Information (optional)</label>
+                                    <textarea class="form-control" id="additionalInfo" rows="3" placeholder="Any special terms, conditions, or additional details..."></textarea>
+                                </div>
+
+                                <hr class="my-4">
+
+                                <!-- Verification -->
+                                <h4 class="mb-3"><i class="bi bi-shield-check"></i> Verification</h4>
+
+                                <div class="mb-3">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="verifyOwner" required>
+                                        <label class="form-check-label" for="verifyOwner">
+                                            I am the owner or authorized representative of this business <span class="text-danger">*</span>
+                                        </label>
+                                        <div class="invalid-feedback">
+                                            You must verify that you're authorized to submit this information.
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="verifyAccurate" required>
+                                        <label class="form-check-label" for="verifyAccurate">
+                                            I confirm that all information provided is accurate <span class="text-danger">*</span>
+                                        </label>
+                                        <div class="invalid-feedback">
+                                            You must confirm that the information is accurate.
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="d-grid gap-2 mt-4">
+                                    <button type="submit" class="btn btn-primary btn-lg">
+                                        <i class="bi bi-send-fill"></i> Submit Discount
+                                    </button>
+                                    <a href="index.html" class="btn btn-outline-secondary">
+                                        <i class="bi bi-arrow-left"></i> Back to Home
+                                    </a>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="successModalLabel">
+                        <i class="bi bi-check-circle-fill"></i> Submission Successful!
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Thank you for submitting your discount! Your submission has been received and will be reviewed by our team.</p>
+                    <p>Below is the JSON data for your submission. Please save this for your records:</p>
+                    <div class="card bg-light">
+                        <div class="card-body">
+                            <pre id="jsonOutput" class="mb-0" style="white-space: pre-wrap; word-wrap: break-word; font-size: 0.85rem;"></pre>
+                        </div>
+                    </div>
+                    <div class="alert alert-info mt-3 mb-0" role="alert">
+                        <small><strong>Note:</strong> In a production environment, this would be automatically submitted to a database. For now, the administrator will manually review and add this data to the website.</small>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="index.html" class="btn btn-primary">Return to Home</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">
+                <i class="bi bi-heart-fill text-danger"></i>
+                DMV Shutdown Heroes - Supporting Our Community
+            </p>
+            <small class="text-muted">
+                Always verify offers with businesses directly before visiting.
+            </small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Form submission JS -->
+    <script src="js/submit-form.js"></script>
+</body>
+</html>

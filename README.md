@@ -14,18 +14,22 @@ During government shutdowns, many federal workers face financial uncertainty. Lo
 - **Responsive Design**: Mobile-friendly interface built with Bootstrap 5
 - **Daily Updates**: Discount information is regularly updated to ensure accuracy
 - **Location Information**: Complete address, phone, and website details for each business
+- **Community Submissions**: Business owners can submit their discounts through an online form
 
 ## Website Structure
 
 ```
 DMV-shutdown-heroes/
-├── index.html          # Main HTML file
+├── index.html              # Main HTML file
+├── submit.html             # Discount submission form
 ├── css/
-│   └── styles.css      # Custom styling
+│   └── styles.css          # Custom styling
 ├── js/
-│   ├── discounts-data.js  # Discount data structure
-│   └── app.js          # Main application logic
-└── README.md           # Project documentation
+│   ├── discounts-data.js   # Discount data structure
+│   ├── app.js              # Main application logic
+│   └── submit-form.js      # Form submission handling
+├── README.md               # Project documentation
+└── SUBMISSION_PROCESS.md   # Submission process guide
 ```
 
 ## Technologies Used
@@ -73,7 +77,16 @@ To add or update discount information, edit the `js/discounts-data.js` file. Eac
 
 ## For Businesses
 
-If you're a business owner who wants to support furloughed federal workers, we'd love to feature your discount! The website includes information on how businesses can submit their offers.
+If you're a business owner who wants to support furloughed federal workers, we'd love to feature your discount!
+
+### Submitting Your Discount
+
+1. Visit the [Submission Form](submit.html) on the website
+2. Fill out the required information about your business and discount offer
+3. Submit the form - your information will be reviewed before being published
+4. Our team will contact you to verify the details
+
+For more information about the submission process, see [SUBMISSION_PROCESS.md](SUBMISSION_PROCESS.md).
 
 ## Requirements for Federal Workers
 
